@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:image" content="https://i.imgur.com/shw6fcK.png">
+    <title>US Stock Trading Insights & Signals 2026 | Free Premium Group</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-attachment: fixed;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 15px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #25D366, #1da851, #00b894);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            color: #ddd;
+        }
+        
+        /* WhatsApp Button Styles */
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 18px 35px;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-btn:hover {
+            background: #1da851;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.6);
+        }
+        
+        .whatsapp-btn i {
+            margin-right: 12px;
+            font-size: 1.5rem;
+        }
+        
+        /* Main Content */
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .content-left {
+            flex: 1;
+            min-width: 300px;
+            background: rgba(0, 0, 0, 0.75);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+        }
+        
+        .content-right {
+            flex: 1;
+            min-width: 300px;
+            background: rgba(0, 0, 0, 0.75);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+        }
+        
+        h2 {
+            color: #25D366;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #25D366;
+        }
+        
+        h3 {
+            color: #00b894;
+            margin: 25px 0 15px;
+        }
+        
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        .highlight {
+            color: #25D366;
+            font-weight: bold;
+        }
+        
+        .year-highlight {
+            color: #f1c40f;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        ul {
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+        
+        li {
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+        }
+        
+        /* Image Gallery */
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-10px);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .image-overlay a {
+            color: #25D366;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            display: block;
+        }
+        
+        /* Call to Action Section */
+        .cta-section {
+            text-align: center;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 50px 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+        
+        .cta-title {
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            color: #f1c40f;
+        }
+        
+        .cta-subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            color: #ddd;
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            color: #aaa;
+            font-size: 0.9rem;
+            border-top: 1px solid #333;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .content-left, .content-right {
+                padding: 20px;
+            }
+            
+            .whatsapp-btn {
+                padding: 15px 25px;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>US Stock Trading Insights & 2026 Signals</h1>
+            <p class="subtitle">As 2025 draws to a close, get ready for exclusive 2026 trading opportunities!</p>
+            <a href="https://chat.whatsapp.com/If52evquvCSKzdmjqlNvEo" class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> FREE JOIN TO GET SIGNALS!
+            </a>
+            <p>Join our exclusive WhatsApp group for premium US stock trading insights</p>
+        </header>
+        
+        <div class="main-content">
+            <div class="content-left">
+                <h2>What You'll Get in Our Group</h2>
+                
+                <h3>Free Pre-Market Stock Picks</h3>
+                <p>Receive carefully selected premium stock recommendations before the market opens each trading day. Our team analyzes overnight developments to identify the best opportunities.</p>
+                
+                <h3>Real-Time Market Analysis</h3>
+                <p>Get live updates and analysis as market conditions evolve throughout the trading day. We monitor key indicators, breaking news, and price action to help you make informed decisions.</p>
+                
+                <h3>Simple Technical Analysis</h3>
+                <p>Learn practical trading strategies with our straightforward technical analysis. We break down complex charts into easy-to-understand insights you can immediately apply.</p>
+                
+                <h3>Community Insights</h3>
+                <p>Connect with other serious traders, share perspectives, and discuss market trends in a supportive community environment.</p>
+                
+                <div class="whatsapp-btn-container">
+                    <a href="https://chat.whatsapp.com/If52evquvCSKzdmjqlNvEo" class="whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> JOIN NOW FOR FREE ACCESS!
+                    </a>
+                </div>
+            </div>
+            
+            <div class="content-right">
+                <h2>Why Join Now?</h2>
+                
+                <p><span class="highlight">2025 is nearing its end</span>, and the transition to a new trading year brings fresh opportunities and market dynamics. Historical data shows that year-end and new year periods often create unique market conditions that savvy traders can capitalize on.</p>
+                
+                <p>Our focus is already shifting to <span class="year-highlight">2026 trading signals and setups</span>. We're analyzing sector rotations, economic indicators, and technical patterns that could shape the early 2026 trading landscape.</p>
+                
+                <h3>Key Areas We're Monitoring:</h3>
+                <ul>
+                    <li>Year-end portfolio rebalancing effects</li>
+                    <li>January effect potential in small-cap stocks</li>
+                    <li>Sector leadership changes for 2026</li>
+                    <li>Federal Reserve policy implications</li>
+                    <li>Earnings season preparation strategies</li>
+                    <li>Technical breakouts as markets establish new trends</li>
+                </ul>
+                
+                <p>Our group provides the insights and community support you need to navigate these transitions successfully.</p>
+                
+                <p><span class="highlight">Limited spots available</span> - Join today to ensure you don't miss early access to our 2026 trading framework!</p>
+            </div>
+        </div>
+        
+        <div class="image-gallery">
+            <div class="gallery-item">
+                <img src="https://i.imgur.com/shw6fcK.png" alt="Stock Trading Analysis Chart">
+                <div class="image-overlay">
+                    <a href="https://chat.whatsapp.com/If52evquvCSKzdmjqlNvEo" target="_blank">Join Group for More Insights →</a>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="https://i.imgur.com/qXuKduZ.png" alt="Market Trends 2026">
+                <div class="image-overlay">
+                    <a href="https://chat.whatsapp.com/If52evquvCSKzdmjqlNvEo" target="_blank">Get 2026 Trading Signals →</a>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="https://i.imgur.com/XBEZWJj.jpeg" alt="Technical Analysis Patterns">
+                <div class="image-overlay">
+                    <a href="https://chat.whatsapp.com/If52evquvCSKzdmjqlNvEo" target="_blank">Learn Trading Strategies →</a>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="https://i.imgur.com/NA1jISk.jpeg" alt="Investment Portfolio Growth">
+                <div class="image-overlay">
+                    <a href="https://chat.whatsapp.com/If52evquvCSKzdmjqlNvEo" target="_blank">Join Free Premium Group →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="cta-section">
+            <h2 class="cta-title">Ready for Your 2026 Trading Success?</h2>
+            <p class="cta-subtitle">Join hundreds of traders who are already preparing for the opportunities ahead</p>
+            <p>Our WhatsApp group is completely <span class="highlight">FREE</span> with no hidden costs. We're building a community of serious traders who want to improve their skills and results.</p>
+            <p>You'll get daily market analysis, stock picks, technical insights, and direct access to experienced traders.</p>
+            
+            <a href="https://chat.whatsapp.com/If52evquvCSKzdmjqlNvEo" class="whatsapp-btn" target="_blank" style="padding: 20px 40px; font-size: 1.4rem;">
+                <i class="fab fa-whatsapp"></i> FREE JOIN TO GET INFORMATION!
+            </a>
+            
+            <p style="margin-top: 20px; font-style: italic;">Spots are filling fast - join today before we reach capacity!</p>
+        </div>
+        
+        <footer>
+            <p>Disclaimer: This is an educational/informational group. All trading decisions are your own responsibility.</p>
+            <p>© 2025 US Stock Trading Insights Group. All images are for illustrative purposes.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Add click event to all gallery images to redirect to WhatsApp
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', function() {
+                window.open('https://chat.whatsapp.com/If52evquvCSKzdmjqlNvEo', '_blank');
+            });
+        });
+        
+        // Add animation to WhatsApp button on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.whatsapp-btn');
+            buttons.forEach(button => {
+                button.style.animation = 'pulse 2s infinite';
+            });
+            
+            // Add CSS animation for pulse effect
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes pulse {
+                    0% { transform: scale(1); box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4); }
+                    50% { transform: scale(1.05); box-shadow: 0 8px 25px rgba(37, 211, 102, 0.7); }
+                    100% { transform: scale(1); box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4); }
+                }
+            `;
+            document.head.appendChild(style);
+        });
+    </script>
+</body>
+</html>
